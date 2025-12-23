@@ -1,0 +1,14 @@
+
+### ✅ Change it to this (SAFE):
+```text
+The following is {language} code.
+
+First, roast the code sarcastically but intelligently.
+Then:
+1. List the real technical issues.
+2. Explain why they are problems.
+3. Rewrite the code cleanly and correctly.
+4. Explain how an interviewer would judge this code.
+
+Code:
+{code}
